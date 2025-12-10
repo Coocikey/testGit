@@ -1,10 +1,10 @@
 package com.example.demo;
 
 public class father {
-    public int name;
+    public String name;
     public int age;
     public father(){}
-    public father(int name, int age){
+    public father(String name, int age){
         this.name=name;
         this.age=age;
     }
