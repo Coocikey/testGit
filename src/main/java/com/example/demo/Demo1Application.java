@@ -9,5 +9,8 @@ public class Demo1Application {
 	public static void main(String[] args) {
 		SpringApplication.run(Demo1Application.class, args);
 	}
+    String a= "a";
+    String b="b";
+    String c="c";
 
 }
