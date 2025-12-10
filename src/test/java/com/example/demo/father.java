@@ -8,7 +8,7 @@ public class father {
         this.name=name;
         this.age=age;
     }
-    public void eat(){};
-    public void sleep(){};
-    public void work(){};
+    public void eat(){}
+    public void sleep(){}
+    public void work(){}
 }
